@@ -13,8 +13,10 @@ ng generate component dialog-konfirmasi 
 
 Tampilan app.module.ts
 
-Tampilan app.component.ts
+![Aps mod ts](https://user-images.githubusercontent.com/62325222/80109995-64c73c00-85a8-11ea-8342-43cfc9f15a75.jpg)
 
+Tampilan app.component.ts
+![Compnn ts](https://user-images.githubusercontent.com/62325222/80110017-6abd1d00-85a8-11ea-8cc9-1ecdfbfc6581.jpg)
 Tampilan database.php
 
 Tampilan tambah-alamat.component.html 
