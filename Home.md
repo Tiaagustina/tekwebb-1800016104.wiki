@@ -9,10 +9,9 @@ ng generate component tambah-alamat 
 ng generate component detail-alamat
 ng generate component dialog-konfirmasi 
 
-4. berikut hasil dari codingan menggunakan sublime
+4.Berikut merupakan hasil dari codingan menggunakan sublime
 
 Tampilan app.module.ts
-
 ![Aps mod ts](https://user-images.githubusercontent.com/62325222/80109995-64c73c00-85a8-11ea-8342-43cfc9f15a75.jpg)
 
 Tampilan app.component.ts
@@ -40,10 +39,10 @@ Tampilan detail-alamat.component.html 
 detail-alamat.component.ts 
 
 
-9. berikut Tampilan Pada localhost/buku-alamat 
+9. Berikut Tampilan Pada localhost/buku-alamat 
 
-Delete Alamat 
+Menghapus Alamat 
 
-Penambahan Alamat 
+Menambahkan Alamat 
 
 
