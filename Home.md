@@ -17,18 +17,25 @@ Tampilan app.module.ts
 
 Tampilan app.component.ts
 ![Compnn ts](https://user-images.githubusercontent.com/62325222/80110017-6abd1d00-85a8-11ea-8cc9-1ecdfbfc6581.jpg)
+
 Tampilan database.php
 ![Dat](https://user-images.githubusercontent.com/62325222/80110289-b7a0f380-85a8-11ea-8a90-f5546a1366fa.jpg)
+
 Tampilan tambah alamat.component.html 
 ![Php](https://user-images.githubusercontent.com/62325222/80110360-cb4c5a00-85a8-11ea-9fc8-7db6daa9a740.jpg)
+
 Tampilan tambah-alamat.component.ts 
-![Tmbah almt](https://user-images.githubusercontent.com/62325222/80110345-c8516980-85a8-11ea-9daf-9c8d6aaa6465.jpg)
-Tampilan app.component.css 
-![Dialog](https://user-images.githubusercontent.com/62325222/80110335-c4254c00-85a8-11ea-9679-5873572f2e00.jpg)
-Tampilan dialog-konfirmasi.component.html 
+
 ![Tbh alamt](https://user-images.githubusercontent.com/62325222/80110382-d1423b00-85a8-11ea-8d17-07bcd21324b5.jpg)
 
+Tampilan app.component.css 
+![Dialog](https://user-images.githubusercontent.com/62325222/80110335-c4254c00-85a8-11ea-9679-5873572f2e00.jpg)
+
+Tampilan dialog-konfirmasi.component.html 
+
+
 Tampilan detail-alamat.component.html 
+![Tmbah almt](https://user-images.githubusercontent.com/62325222/80110345-c8516980-85a8-11ea-9daf-9c8d6aaa6465.jpg)
 
 8. localhost/phpmyadmin 
 detail-alamat.component.ts 
