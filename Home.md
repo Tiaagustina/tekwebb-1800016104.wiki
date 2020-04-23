@@ -1,9 +1,9 @@
 1. Membuat folder buku-alamat via cmd/terminal ng new buku-alamat tunggu hingga selesai dan ng serve memanggil localhost:4200 
- 
+![1](https://user-images.githubusercontent.com/62325222/80109161-5f1d2680-85a7-11ea-8d24-dc01442c8630.jpg) 
 2. Selanjutnya buka localhost:4200 dan melakukan kodingan pada sublime 
-
+![2](https://user-images.githubusercontent.com/62325222/80109174-617f8080-85a7-11ea-90d8-713331507f3b.jpg)
 3. kemudian buka cmd /terminal ketik ng add @angular/material membuat choose theme dan bisa memilih warna coding intinya dan ini hasilnya pada setiap coding 
-
+![3](https://user-images.githubusercontent.com/62325222/80109184-647a7100-85a7-11ea-83fe-dc1c9f6faa33.jpg)
 Lalu buat :
 ng generate component tambah-alamat 
 ng generate component detail-alamat
