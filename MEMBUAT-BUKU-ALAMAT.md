@@ -35,14 +35,12 @@ Tampilan dialog-konfirmasi.component.html 
 Tampilan detail-alamat.component.html 
 ![Tmbah almt](https://user-images.githubusercontent.com/62325222/80110345-c8516980-85a8-11ea-9daf-9c8d6aaa6465.jpg)
 
-8. localhost/phpmyadmin 
-detail-alamat.component.ts 
 
+8. Tampilan Pada localhost/buku-alamat belum bisa ditampilkan:(
 
-9. Berikut Tampilan Pada localhost/buku-alamat 
+9. Menghapus Alamat : Dengan mengklik titik 3 disamping,lalu klik Hapus dan pilih Ya
 
-Menghapus Alamat 
+10. Menambahkan Alamat : dengan cara yang sama,kemudian tinggal mengisi buku alamatnya kembali sesuai data diri
 
-Menambahkan Alamat 
 
 
