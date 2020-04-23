@@ -25,14 +25,13 @@ Tampilan tambah alamat.component.html 
 ![Php](https://user-images.githubusercontent.com/62325222/80110360-cb4c5a00-85a8-11ea-9fc8-7db6daa9a740.jpg)
 
 Tampilan tambah-alamat.component.ts 
-
 ![Tbh alamt](https://user-images.githubusercontent.com/62325222/80110382-d1423b00-85a8-11ea-8d17-07bcd21324b5.jpg)
 
 Tampilan app.component.css 
 ![Dialog](https://user-images.githubusercontent.com/62325222/80110335-c4254c00-85a8-11ea-9679-5873572f2e00.jpg)
 
 Tampilan dialog-konfirmasi.component.html 
-
+![Cmpnn dia](https://user-images.githubusercontent.com/62325222/80112286-1ff0d480-85ab-11ea-9251-484f88494d78.jpg)
 
 Tampilan detail-alamat.component.html 
 ![Tmbah almt](https://user-images.githubusercontent.com/62325222/80110345-c8516980-85a8-11ea-9daf-9c8d6aaa6465.jpg)
